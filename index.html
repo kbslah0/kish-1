@@ -3,29 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>كيش للسفر والسياحة</title>
+  <title>كيش للسفر والسياحة - بوابة مكاتب الحجز</title>
+  <meta name="description" content="منصة كيش المتكاملة لمكاتب الحجز - حجوزات طيران وفنادق بأسعار الجملة">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- شريط العلوي -->
-  <header class="header">
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
     <div class="container">
       <div class="header-content">
         <a href="#" class="logo">
           <img src="https://c.top4top.io/p_383756q1u1.png" alt="كيش" class="logo-img">
-          <span class="logo-text">كيش <small>للسفر والسياحة</small></span>
+          <span class="logo-text">كيش <small>بوابة المكاتب</small></span>
         </a>
         <nav class="nav" id="nav">
           <ul class="nav-list">
             <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
-            <li><a href="#about" class="nav-link">عن كيش</a></li>
+            <li><a href="#dashboard" class="nav-link">لوحة التحكم</a></li>
             <li><a href="#services" class="nav-link">خدماتنا</a></li>
-            <li><a href="#flight-booking" class="nav-link">حجز طيران</a></li>
-            <li><a href="#hotel-booking" class="nav-link">حجز فنادق</a></li>
+            <li><a href="#booking" class="nav-link">حجز</a></li>
+            <li><a href="#destinations" class="nav-link">الوجهات</a></li>
             <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+            <li><a href="#" class="nav-link nav-cta"><i class="fas fa-user"></i> دخول المكاتب</a></li>
           </ul>
         </nav>
         <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
@@ -35,294 +37,446 @@
     </div>
   </header>
 
-  <!-- القسم الرئيسي -->
+  <!-- ===== Hero ===== -->
   <section class="hero" id="hero">
-    <div class="hero-overlay"></div>
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-logo">
-          <img src="https://c.top4top.io/p_383756q1u1.png" alt="كيش">
-        </div>
-        <h1>كيش للسفر والسياحة</h1>
-        <p class="hero-subtitle">وجهتك الأولى لحجز تذاكر الطيران والفنادق بأفضل الأسعار</p>
-        <p class="hero-desc">نقدم لكم خدمات سياحية متكاملة تجعل رحلتكم لا تُنسى. ثقتكم هي هدفنا وراحتكم أولويتنا.</p>
-        <div class="hero-btns">
-          <a href="#flight-booking" class="btn btn-primary"><i class="fas fa-plane"></i> احجز طيرانك</a>
-          <a href="#hotel-booking" class="btn btn-outline"><i class="fas fa-hotel"></i> احجز فندقك</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-shape hero-shape-1"></div>
+    <div class="hero-shape hero-shape-2"></div>
 
-  <!-- قسم عن كيش -->
-  <section class="about section" id="about">
     <div class="container">
-      <div class="section-header">
-        <h2>عن <span>كيش</span></h2>
-        <p>شريكك الموثوق في عالم السفر والسياحة</p>
-      </div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>كيش للسفر والسياحة هي شركة رائدة في مجال السياحة والسفر، نقدم لعملائنا الكرام خدمات حجوزات الطيران والفنادق بأفضل العروض وأقل الأسعار.</p>
-          <p>نتميز بفريق عمل محترف ذو خبرة طويلة في مجال السياحة، ونسعى دائماً لتقديم تجربة سفر فريدة تلبي تطلعات عملائنا الكرام.</p>
-          <div class="about-stats">
-            <div class="stat">
-              <span class="stat-num" data-count="5000">0</span>
-              <span class="stat-label">عميل سعيد</span>
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-check-circle"></i>
+            منصة معتمدة لمكاتب الحجز والسفر
+          </div>
+          <h1>منصة <span>كيش</span> المتكاملة<br>لمكاتب الحجز</h1>
+          <p>نقدم لمكتبك أحدث تقنيات حجز الطيران والفنادق بأسعار الجملة. نظام متكامل لإدارة الحجوزات، تقارير فورية، وأفضل العروض الحصرية لمكاتب السفر.</p>
+          <div class="hero-btns">
+            <a href="#booking" class="btn btn-primary"><i class="fas fa-plane"></i> ابدأ الحجز الآن</a>
+            <a href="#dashboard" class="btn btn-outline"><i class="fas fa-chart-bar"></i> عرض لوحة التحكم</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <h3>5000+</h3>
+              <p>مكتب شريك</p>
             </div>
-            <div class="stat">
-              <span class="stat-num" data-count="150">0</span>
-              <span class="stat-label">وجهة سياحية</span>
+            <div class="hero-stat">
+              <h3>150+</h3>
+              <p>وجهة سياحية</p>
             </div>
-            <div class="stat">
-              <span class="stat-num" data-count="50">0</span>
-              <span class="stat-label">شريك فندقي</span>
+            <div class="hero-stat">
+              <h3>50+</h3>
+              <p>شريك فندقي</p>
             </div>
-            <div class="stat">
-              <span class="stat-num" data-count="10">0</span>
-              <span class="stat-label">سنوات خبرة</span>
+            <div class="hero-stat">
+              <h3>10+</h3>
+              <p>سنوات خبرة</p>
             </div>
           </div>
         </div>
-        <div class="about-image">
-          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600" alt="سفر">
+
+        <div class="hero-visual">
+          <div class="hero-card-main">
+            <h3><i class="fas fa-plane"></i> حجز طيران سريع</h3>
+            <div class="hero-form-row">
+              <div class="hero-form-group">
+                <label>من</label>
+                <input type="text" placeholder="مدينة المغادرة" id="heroFrom">
+              </div>
+              <div class="hero-form-group">
+                <label>إلى</label>
+                <input type="text" placeholder="مدينة الوصول" id="heroTo">
+              </div>
+            </div>
+            <div class="hero-form-row">
+              <div class="hero-form-group">
+                <label>المغادرة</label>
+                <input type="date" id="heroDepart">
+              </div>
+              <div class="hero-form-group">
+                <label>العودة</label>
+                <input type="date" id="heroReturn">
+              </div>
+            </div>
+            <button class="hero-card-btn" onclick="scrollToBooking()">
+              <i class="fas fa-search"></i> ابحث عن رحلات
+            </button>
+          </div>
+
+          <div class="hero-card-floating hero-card-floating-1">
+            <div class="floating-icon green"><i class="fas fa-tags"></i></div>
+            <div class="floating-text">
+              <h4>أسعار الجملة</h4>
+              <p>خصومات حصرية للمكاتب</p>
+            </div>
+          </div>
+
+          <div class="hero-card-floating hero-card-floating-2">
+            <div class="floating-icon blue"><i class="fas fa-clock"></i></div>
+            <div class="floating-text">
+              <h4>حجز فوري</h4>
+              <p>تأكيد خلال دقائق</p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- قسم الخدمات -->
+  <!-- ===== Dashboard ===== -->
+  <section class="dashboard section" id="dashboard">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label"><i class="fas fa-chart-line"></i> نظرة عامة</span>
+        <h2>لوحة تحكم <span>المكاتب</span></h2>
+        <p>إحصائيات فورية عن الحجوزات والأرباح وإدارة العملاء</p>
+      </div>
+      <div class="dashboard-grid">
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <div class="dash-card-icon green"><i class="fas fa-ticket-alt"></i></div>
+            <span class="dash-card-change up"><i class="fas fa-arrow-up"></i> 12%</span>
+          </div>
+          <h3>1,248</h3>
+          <p>حجوزات الطيران</p>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <div class="dash-card-icon blue"><i class="fas fa-hotel"></i></div>
+            <span class="dash-card-change up"><i class="fas fa-arrow-up"></i> 8%</span>
+          </div>
+          <h3>856</h3>
+          <p>حجوزات الفنادق</p>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <div class="dash-card-icon amber"><i class="fas fa-users"></i></div>
+            <span class="dash-card-change up"><i class="fas fa-arrow-up"></i> 5%</span>
+          </div>
+          <h3>2,134</h3>
+          <p>إجمالي العملاء</p>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <div class="dash-card-icon purple"><i class="fas fa-dollar-sign"></i></div>
+            <span class="dash-card-change up"><i class="fas fa-arrow-up"></i> 18%</span>
+          </div>
+          <h3>$48.2K</h3>
+          <p>إجمالي الأرباح</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How It Works ===== -->
+  <section class="how-it-works section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label"><i class="fas fa-cogs"></i> طريقة العمل</span>
+        <h2>كيف تعمل منصة <span>كيش</span></h2>
+        <p>أربع خطوات بسيطة لبدء حجوزاتك مع منصة كيش</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>سجل مكتبك</h3>
+          <p>أنشئ حساباً مجانياً لمكتبك وابدأ رحلة الحجز</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>ابحث عن الرحلة</h3>
+          <p>أدخل وجهتك وتاريخ سفرك للحصول على أفضل العروض</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>احجز وأكد</h3>
+          <p>اختر العرض المناسب وأكمل الحجز بتأكيد فوري</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>تابع أرباحك</h3>
+          <p>راقب الحجوزات والأرباح عبر لوحة التحكم المباشرة</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
   <section class="services section" id="services">
     <div class="container">
       <div class="section-header">
-        <h2>خدمات <span>كيش</span></h2>
-        <p>نقدم لكم مجموعة متكاملة من الخدمات السياحية</p>
+        <span class="section-label"><i class="fas fa-star"></i> خدماتنا</span>
+        <h2>خدمات <span>كيش</span> لمكاتب الحجز</h2>
+        <p>نقدم لمكتبك كل ما تحتاجه لتنمية أعمالك السياحية</p>
       </div>
       <div class="services-grid">
         <div class="service-card">
           <div class="service-icon"><i class="fas fa-plane"></i></div>
           <h3>حجوزات الطيران</h3>
-          <p>أفضل عروض تذاكر الطيران لجميع الوجهات المحلية والدولية بأسعار تنافسية.</p>
+          <p>أفضل عروض تذاكر الطيران لجميع الوجهات المحلية والدولية بأسعار الجملة للمكاتب.</p>
         </div>
         <div class="service-card">
           <div class="service-icon"><i class="fas fa-hotel"></i></div>
           <h3>حجوزات الفنادق</h3>
-          <p>احجز فندقك المفضل من بين آلاف الفنادق حول العالم بأفضل الأسعار.</p>
+          <p>احجز فندقك المفضل من بين آلاف الفنادق حول العالم بعمولات خاصة للمكاتب.</p>
         </div>
         <div class="service-card">
           <div class="service-icon"><i class="fas fa-umbrella-beach"></i></div>
-          <h3>رحلات سياحية</h3>
-          <p>برامج سياحية متكاملة تشمل زيارة أشهر المعالم والأماكن السياحية.</p>
+          <h3>الرحلات السياحية</h3>
+          <p>برامج سياحية متكاملة تشمل زيارة أشهر المعالم بأسعار تنافسية للمكاتب.</p>
         </div>
         <div class="service-card">
           <div class="service-icon"><i class="fas fa-car"></i></div>
           <h3>تأجير سيارات</h3>
-          <p>خدمة تأجير السيارات بأسعار مميزة لتتمتع بمرونة التنقل في وجهتك.</p>
+          <p>خدمة تأجير السيارات بأسعار مميزة للمكاتب لتتمتع بمرونة التنقل.</p>
         </div>
         <div class="service-card">
           <div class="service-icon"><i class="fas fa-passport"></i></div>
           <h3>الخدمات القنصلية</h3>
-          <p>مساعدة في إجراءات التأشيرات واستخراج جوازات السفر.</p>
+          <p>مساعدة في إجراءات التأشيرات واستخراج جوازات السفر للعملاء.</p>
         </div>
         <div class="service-card">
           <div class="service-icon"><i class="fas fa-headset"></i></div>
           <h3>دعم على مدار الساعة</h3>
-          <p>فريق دعم متاح 24/7 للإجابة عن استفساراتكم ومساعدتكم.</p>
+          <p>فريق دعم متاح 24/7 للإجابة عن استفساراتكم ومساعدتكم الفورية.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- قسم حجز الطيران -->
-  <section class="booking section" id="flight-booking">
+  <!-- ===== Booking ===== -->
+  <section class="booking-section section" id="booking">
     <div class="container">
       <div class="section-header">
-        <h2>حجز تذاكر <span>الطيران</span></h2>
-        <p>ابحث عن أفضل رحلات الطيران بأقل الأسعار</p>
+        <span class="section-label"><i class="fas fa-book"></i> نظام الحجز</span>
+        <h2>حجز <span>الطيران والفنادق</span></h2>
+        <p>ابحث واحجز بأفضل الأسعار الحصرية لمكاتب السفر</p>
       </div>
-      <div class="booking-form">
-        <form id="flightForm">
-          <div class="form-row">
-            <div class="form-group">
-              <label><i class="fas fa-location-dot"></i> من</label>
-              <input type="text" placeholder="مدينة المغادرة" required>
-            </div>
-            <div class="form-group">
-              <label><i class="fas fa-location-dot"></i> إلى</label>
-              <input type="text" placeholder="مدينة الوصول" required>
-            </div>
+
+      <div class="booking-tabs">
+        <button class="booking-tab active" data-tab="flight">
+          <i class="fas fa-plane"></i> حجز طيران
+        </button>
+        <button class="booking-tab" data-tab="hotel">
+          <i class="fas fa-hotel"></i> حجز فندق
+        </button>
+      </div>
+
+      <!-- Flight Booking -->
+      <div class="booking-panel active" id="panel-flight">
+        <div class="booking-form">
+          <div class="booking-card">
+            <form id="flightForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label><i class="fas fa-location-dot"></i> من</label>
+                  <input type="text" placeholder="مدينة المغادرة" required>
+                </div>
+                <div class="form-group">
+                  <label><i class="fas fa-location-dot"></i> إلى</label>
+                  <input type="text" placeholder="مدينة الوصول" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label><i class="fas fa-calendar"></i> تاريخ المغادرة</label>
+                  <input type="date" required>
+                </div>
+                <div class="form-group">
+                  <label><i class="fas fa-calendar"></i> تاريخ العودة</label>
+                  <input type="date">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label><i class="fas fa-user"></i> عدد المسافرين</label>
+                  <select>
+                    <option>1 مسافر</option>
+                    <option>2 مسافر</option>
+                    <option>3 مسافر</option>
+                    <option>4 مسافر</option>
+                    <option>5+ مسافر</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label><i class="fas fa-tag"></i> درجة السفر</label>
+                  <select>
+                    <option>الدرجة السياحية</option>
+                    <option>درجة رجال الأعمال</option>
+                    <option>الدرجة الأولى</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-divider">أو</div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label><i class="fas fa-building"></i> رمز مكتب الحجز</label>
+                  <input type="text" placeholder="مثال: KISH001">
+                </div>
+                <div class="form-group">
+                  <label><i class="fas fa-percent"></i> كود الخصم</label>
+                  <input type="text" placeholder="أدخل كود الخصم">
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fas fa-search"></i> ابحث عن رحلات
+              </button>
+            </form>
           </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label><i class="fas fa-calendar"></i> تاريخ المغادرة</label>
-              <input type="date" required>
-            </div>
-            <div class="form-group">
-              <label><i class="fas fa-calendar"></i> تاريخ العودة</label>
-              <input type="date">
-            </div>
+        </div>
+      </div>
+
+      <!-- Hotel Booking -->
+      <div class="booking-panel" id="panel-hotel">
+        <div class="booking-form">
+          <div class="booking-card">
+            <form id="hotelForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label><i class="fas fa-location-dot"></i> الوجهة</label>
+                  <input type="text" placeholder="اسم المدينة أو الفندق" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label><i class="fas fa-calendar"></i> تاريخ الوصول</label>
+                  <input type="date" required>
+                </div>
+                <div class="form-group">
+                  <label><i class="fas fa-calendar"></i> تاريخ المغادرة</label>
+                  <input type="date" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label><i class="fas fa-user"></i> عدد النزلاء</label>
+                  <select>
+                    <option>1 شخص</option>
+                    <option>2 شخص</option>
+                    <option>3 شخص</option>
+                    <option>4 شخص</option>
+                    <option>5+ شخص</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label><i class="fas fa-bed"></i> نوع الغرفة</label>
+                  <select>
+                    <option>غرفة قياسية</option>
+                    <option>غرفة ديلوكس</option>
+                    <option>غرفة عائلية</option>
+                    <option>جناح</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fas fa-search"></i> ابحث عن فنادق
+              </button>
+            </form>
           </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label><i class="fas fa-user"></i> عدد المسافرين</label>
-              <select>
-                <option>1 مسافر</option>
-                <option>2 مسافر</option>
-                <option>3 مسافر</option>
-                <option>4 مسافر</option>
-                <option>5+ مسافر</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label><i class="fas fa-tag"></i> درجة السفر</label>
-              <select>
-                <option>الدرجة السياحية</option>
-                <option>درجة رجال الأعمال</option>
-                <option>الدرجة الأولى</option>
-              </select>
-            </div>
-          </div>
-          <button type="submit" class="btn btn-primary btn-submit"><i class="fas fa-search"></i> ابحث عن رحلات</button>
-        </form>
+          <div id="hotelResults" class="hotel-results"></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- قسم حجز الفنادق -->
-  <section class="booking section booking-alt" id="hotel-booking">
+  <!-- ===== Destinations ===== -->
+  <section class="destinations section" id="destinations">
     <div class="container">
       <div class="section-header">
-        <h2>حجز <span>الفنادق</span></h2>
-        <p>ابحث عن أفضل الفنادق وأكثرها راحة</p>
-      </div>
-      <div class="booking-form">
-        <form id="hotelForm">
-          <div class="form-row">
-            <div class="form-group">
-              <label><i class="fas fa-location-dot"></i> الوجهة</label>
-              <input type="text" placeholder="اسم المدينة أو الفندق" required>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label><i class="fas fa-calendar"></i> تاريخ الوصول</label>
-              <input type="date" required>
-            </div>
-            <div class="form-group">
-              <label><i class="fas fa-calendar"></i> تاريخ المغادرة</label>
-              <input type="date" required>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label><i class="fas fa-user"></i> عدد النزلاء</label>
-              <select>
-                <option>1 شخص</option>
-                <option>2 شخص</option>
-                <option>3 شخص</option>
-                <option>4 شخص</option>
-                <option>5+ شخص</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label><i class="fas fa-bed"></i> نوع الغرفة</label>
-              <select>
-                <option>غرفة قياسية</option>
-                <option>غرفة ديلوكس</option>
-                <option>غرفة عائلية</option>
-                <option>جناح</option>
-              </select>
-            </div>
-          </div>
-          <button type="submit" class="btn btn-primary btn-submit"><i class="fas fa-search"></i> ابحث عن فنادق</button>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- قسم الوجهات -->
-  <section class="destinations section">
-    <div class="container">
-      <div class="section-header">
+        <span class="section-label"><i class="fas fa-globe"></i> الوجهات</span>
         <h2>الوجهات <span>الأكثر طلباً</span></h2>
-        <p>اكتشف أشهر الوجهات السياحية التي نقدمها</p>
+        <p>اكتشف أشهر الوجهات السياحية المتاحة لمكاتب الحجز</p>
       </div>
       <div class="destinations-grid">
         <div class="dest-card">
           <div class="dest-img">
-            <img src="https://images.unsplash.com/photo-1506968430777-bf7784a87f23?w=400" alt="دبي">
+            <img src="https://images.unsplash.com/photo-1506968430777-bf7784a87f23?w=400" alt="دبي" loading="lazy">
           </div>
           <div class="dest-info">
             <h3>دبي</h3>
             <p>الإمارات العربية المتحدة</p>
-            <span class="dest-price">ابتداءً من <strong>$299</strong></span>
+            <div class="dest-price">
+              <span>سعر المكتب: <strong>$299</strong></span>
+              <a href="#booking" class="btn btn-primary btn-sm"><i class="fas fa-book"></i> احجز</a>
+            </div>
           </div>
         </div>
         <div class="dest-card">
           <div class="dest-img">
-            <img src="https://images.unsplash.com/photo-1524230572899-a752b3835840?w=400" alt="إسطنبول">
+            <img src="https://images.unsplash.com/photo-1524230572899-a752b3835840?w=400" alt="إسطنبول" loading="lazy">
           </div>
           <div class="dest-info">
             <h3>إسطنبول</h3>
             <p>تركيا</p>
-            <span class="dest-price">ابتداءً من <strong>$199</strong></span>
+            <div class="dest-price">
+              <span>سعر المكتب: <strong>$199</strong></span>
+              <a href="#booking" class="btn btn-primary btn-sm"><i class="fas fa-book"></i> احجز</a>
+            </div>
           </div>
         </div>
         <div class="dest-card">
           <div class="dest-img">
-            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=400" alt="دبي">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=400" alt="أبوظبي" loading="lazy">
           </div>
           <div class="dest-info">
             <h3>أبوظبي</h3>
             <p>الإمارات العربية المتحدة</p>
-            <span class="dest-price">ابتداءً من <strong>$259</strong></span>
+            <div class="dest-price">
+              <span>سعر المكتب: <strong>$259</strong></span>
+              <a href="#booking" class="btn btn-primary btn-sm"><i class="fas fa-book"></i> احجز</a>
+            </div>
           </div>
         </div>
         <div class="dest-card">
           <div class="dest-img">
-            <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=400" alt="شرم الشيخ">
+            <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=400" alt="شرم الشيخ" loading="lazy">
           </div>
           <div class="dest-info">
             <h3>شرم الشيخ</h3>
             <p>مصر</p>
-            <span class="dest-price">ابتداءً من <strong>$149</strong></span>
+            <div class="dest-price">
+              <span>سعر المكتب: <strong>$149</strong></span>
+              <a href="#booking" class="btn btn-primary btn-sm"><i class="fas fa-book"></i> احجز</a>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- قسم اتصل بنا -->
+  <!-- ===== Contact ===== -->
   <section class="contact section" id="contact">
     <div class="container">
       <div class="section-header">
+        <span class="section-label"><i class="fas fa-headset"></i> تواصل معنا</span>
         <h2>اتصل <span>بنا</span></h2>
-        <p>نحن هنا لخدمتك على مدار الساعة</p>
+        <p>نحن هنا لخدمة مكاتب الحجز على مدار الساعة</p>
       </div>
       <div class="contact-grid">
         <div class="contact-info">
-          <div class="contact-item">
+          <div class="contact-card">
             <i class="fas fa-map-marker-alt"></i>
             <div>
-              <h4>العنوان</h4>
+              <h4>المقر الرئيسي</h4>
               <p>شارع الملك فهد، المنطقة التجارية، الرياض، المملكة العربية السعودية</p>
             </div>
           </div>
-          <div class="contact-item">
+          <div class="contact-card">
             <i class="fas fa-phone"></i>
             <div>
-              <h4>رقم الهاتف</h4>
+              <h4>دعم المكاتب</h4>
               <p dir="ltr">+966 55 123 4567</p>
             </div>
           </div>
-          <div class="contact-item">
+          <div class="contact-card">
             <i class="fas fa-envelope"></i>
             <div>
               <h4>البريد الإلكتروني</h4>
-              <p>info@kish-travel.com</p>
+              <p>partners@kish-travel.com</p>
             </div>
           </div>
-          <div class="contact-item">
+          <div class="contact-card">
             <i class="fas fa-clock"></i>
             <div>
               <h4>ساعات العمل</h4>
@@ -330,39 +484,45 @@
             </div>
           </div>
         </div>
-        <div class="contact-form">
+        <div class="contact-form-wrap">
+          <h3>طلب شراكة</h3>
+          <p>سجل مكتبك الآن وانضم إلى شركائنا</p>
           <form id="contactForm">
             <div class="form-row">
               <div class="form-group">
-                <input type="text" placeholder="الاسم الكامل" required>
+                <input type="text" placeholder="اسم المكتب" required>
               </div>
+              <div class="form-group">
+                <input type="text" placeholder="اسم المسؤول" required>
+              </div>
+            </div>
+            <div class="form-row">
               <div class="form-group">
                 <input type="email" placeholder="البريد الإلكتروني" required>
               </div>
+              <div class="form-group">
+                <input type="tel" placeholder="رقم الجوال" required>
+              </div>
             </div>
             <div class="form-group">
-              <input type="text" placeholder="موضوع الرسالة" required>
+              <textarea rows="4" placeholder="رسالتك..." required></textarea>
             </div>
-            <div class="form-group">
-              <textarea rows="5" placeholder="رسالتك..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-submit"><i class="fas fa-paper-plane"></i> إرسال الرسالة</button>
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fas fa-paper-plane"></i> إرسال طلب الشراكة
+            </button>
           </form>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- قسم التذييل -->
+  <!-- ===== Footer ===== -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-about">
-          <div class="footer-logo">
-            <img src="https://c.top4top.io/p_383756q1u1.png" alt="كيش">
-            <span>كيش للسفر والسياحة</span>
-          </div>
-          <p>شركة رائدة في مجال السياحة والسفر، نقدم أفضل خدمات حجوزات الطيران والفنادق بأفضل الأسعار.</p>
+        <div class="footer-brand">
+          <a href="#" class="logo-text">كيش <small>بوابة المكاتب</small></a>
+          <p>منصة كيش المتكاملة لمكاتب الحجز والسفر. نقدم أحدث تقنيات حجز الطيران والفنادق بأسعار الجملة.</p>
           <div class="social-links">
             <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
             <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
@@ -374,27 +534,27 @@
           <h4>روابط سريعة</h4>
           <ul>
             <li><a href="#hero">الرئيسية</a></li>
-            <li><a href="#about">عن كيش</a></li>
+            <li><a href="#dashboard">لوحة التحكم</a></li>
             <li><a href="#services">خدماتنا</a></li>
-            <li><a href="#flight-booking">حجز طيران</a></li>
-            <li><a href="#hotel-booking">حجز فنادق</a></li>
+            <li><a href="#booking">حجز طيران</a></li>
+            <li><a href="#booking">حجز فنادق</a></li>
             <li><a href="#contact">اتصل بنا</a></li>
           </ul>
         </div>
         <div class="footer-links">
-          <h4>خدماتنا</h4>
+          <h4>خدمات المكاتب</h4>
           <ul>
-            <li><a href="#">حجوزات الطيران</a></li>
-            <li><a href="#">حجوزات الفنادق</a></li>
-            <li><a href="#">الرحلات السياحية</a></li>
-            <li><a href="#">تأجير السيارات</a></li>
-            <li><a href="#">الخدمات القنصلية</a></li>
+            <li><a href="#">نظام الحجوزات</a></li>
+            <li><a href="#">بوابة الدفع</a></li>
+            <li><a href="#">التقارير والإحصائيات</a></li>
+            <li><a href="#">إدارة العملاء</a></li>
+            <li><a href="#">العروض الحصرية</a></li>
           </ul>
         </div>
         <div class="footer-newsletter">
           <h4>النشرة البريدية</h4>
-          <p>اشترك لتحصل على أحدث العروض والتخفيضات</p>
-          <form class="newsletter-form">
+          <p>اشترك لتصلك أحدث العروض الحصرية لمكاتب الحجز</p>
+          <form class="newsletter-form" id="newsletterForm">
             <input type="email" placeholder="بريدك الإلكتروني" required>
             <button type="submit"><i class="fas fa-paper-plane"></i></button>
           </form>
@@ -404,14 +564,24 @@
     <div class="footer-bottom">
       <div class="container">
         <p>&copy; 2026 كيش للسفر والسياحة. جميع الحقوق محفوظة.</p>
+        <div class="footer-bottom-links">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">الشروط والأحكام</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- زر العودة للأعلى -->
+  <!-- ===== Scroll Top ===== -->
   <button class="scroll-top" id="scrollTop" aria-label="العودة للأعلى">
     <i class="fas fa-arrow-up"></i>
   </button>
+
+  <!-- ===== Toast ===== -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <p id="toastMessage"></p>
+  </div>
 
   <script src="js/script.js"></script>
 </body>
